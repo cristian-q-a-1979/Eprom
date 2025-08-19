@@ -1,0 +1,2 @@
+# Eprom
+Códigos ".bin"
